@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: laboratorio-foundry
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: FOUNDRY_PROJECT_ENDPOINT
+        sync: false
+      - key: AGENT_1_NAME
+        sync: false
+      - key: AGENT_2_NAME
+        sync: false
+      - key: OPENAI_API_VERSION
+        sync: false
+      - key: AZURE_TENANT_ID
+        sync: false
+      - key: AZURE_CLIENT_ID
+        sync: false
+      - key: AZURE_CLIENT_SECRET
+        sync: false
