@@ -1,0 +1,15 @@
+services:
+  foundry-chat:
+    build: .
+    image: laboratorio-foundry:latest
+    container_name: laboratorio-foundry
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    volumes:
+      - azure_session:/root/.azure
+    restart: unless-stopped
+
+volumes:
+  azure_session:

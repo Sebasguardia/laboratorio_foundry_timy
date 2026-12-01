@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistentes Grupo Herber</title>
+  <link rel="icon" type="image/png" href="/static/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- Fondo espacial animado -->
+  <div class="space" aria-hidden="true">
+    <div class="nebula n1"></div>
+    <div class="nebula n2"></div>
+    <div class="nebula n3"></div>
+    <canvas id="stars"></canvas>
+  </div>
+
+  <div class="app">
+
+    <!-- ZONA DE CHAT -->
+    <main class="chat">
+      <header class="chat-header">
+        <div class="header-text">
+          <span class="eyebrow">Espacio de consulta</span>
+          <div class="title-row">
+            <h1 id="headerName">Timy</h1>
+            <span class="status"><i class="dot"></i> En línea</span>
+          </div>
+          <p id="headerRole">Asesor de cotizaciones</p>
+        </div>
+        <button id="newChat" class="new-chat" type="button" title="Empezar una conversación nueva">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          Nueva conversación
+        </button>
+      </header>
+
+      <div id="messages" aria-live="polite"></div>
+
+      <div class="composer-zone">
+        <div id="chips" class="chips"></div>
+        <form id="chatForm" autocomplete="off">
+          <input id="message" placeholder="Escribe tu consulta..." maxlength="2000" required>
+          <button type="submit" id="sendBtn" aria-label="Enviar">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M2.4 20.6 22 12 2.4 3.4 2.3 10l14 2-14 2z"/></svg>
+          </button>
+        </form>
+        <p class="disclaimer">Enter para enviar · Los asistentes pueden cometer errores, confirma los datos importantes con tu área.</p>
+      </div>
+    </main>
+
+    <!-- PANEL DERECHO: LOGO Y ASISTENTES -->
+    <aside class="side">
+      <img class="logo" src="/static/logo.png" alt="Grupo Herber · Seguridad, Rescate, MATPEL">
+
+      <p class="side-label">Tus asistentes</p>
+
+      <button class="agent-card active" data-agent="agente1" type="button">
+        <span class="avatar timy"><img src="/static/timy.svg" alt="Timy"></span>
+        <span class="agent-info">
+          <strong>Timy</strong>
+          <em>Área Comercial</em>
+          <small>Cotizaciones, precios, fechas y pagos de los cursos.</small>
+        </span>
+        <i class="dot"></i>
+      </button>
+
+      <button class="agent-card" data-agent="agente2" type="button">
+        <span class="avatar kiki"><img src="/static/kiki.svg" alt="Kiki"></span>
+        <span class="agent-info">
+          <strong>Kiki</strong>
+          <em>Recursos Humanos</em>
+          <small>Permisos, vacaciones, gratificaciones y asistencia.</small>
+        </span>
+        <i class="dot"></i>
+      </button>
+
+      <div class="tip">
+        <span>Consejo</span>
+        Cada asistente recuerda tu conversación mientras no recargues la página.
+      </div>
+
+      <!-- Mascota decorativa -->
+      <div class="cat-zone" id="catZone" title="¡Hazle clic!">
+        <canvas id="cat" width="26" height="15"></canvas>
+        <span class="bubble" id="catBubble">¡Miau!</span>
+        <div class="ground"></div>
+      </div>
+
+      <div class="side-footer">Powered by Microsoft Foundry</div>
+    </aside>
+
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

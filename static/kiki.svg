@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bgK2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8d0"/><stop offset="1" stop-color="#f1d46c"/>
+    </linearGradient>
+    <clipPath id="c"><circle cx="100" cy="100" r="100"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="200" height="200" fill="url(#bgK2)"/>
+    <!-- pelo largo (atrás) -->
+    <path d="M46 92 C38 140 50 170 64 178 L136 178 C150 170 162 140 154 92 C152 52 128 34 100 34 C72 34 48 52 46 92 Z" fill="#2a1b19"/>
+    <!-- saco -->
+    <path d="M14 200 C18 160 54 144 100 144 C146 144 182 160 186 200 Z" fill="#243f4b"/>
+    <!-- blusa -->
+    <path d="M80 146 L100 182 L120 146 Z" fill="#f4f7f8"/>
+    <!-- solapas -->
+    <path d="M80 146 L100 182 L88 200 L60 200 C62 170 72 152 80 146 Z" fill="#1c3340"/>
+    <path d="M120 146 L100 182 L112 200 L140 200 C138 170 128 152 120 146 Z" fill="#1c3340"/>
+    <!-- cuello -->
+    <path d="M87 112 L113 112 L115 148 C108 158 92 158 85 148 Z" fill="#dca07a"/>
+    <!-- cabeza -->
+    <ellipse cx="100" cy="92" rx="36" ry="42" fill="#efbd96"/>
+    <!-- orejas -->
+    <ellipse cx="64" cy="98" rx="5" ry="8" fill="#e6ab84"/>
+    <ellipse cx="136" cy="98" rx="5" ry="8" fill="#e6ab84"/>
+    <!-- flequillo -->
+    <path d="M62 92 C58 50 84 38 100 38 C122 38 144 52 138 92 C130 78 118 66 100 62 C84 66 70 78 62 92 Z" fill="#2a1b19"/>
+    <path d="M100 62 C112 64 124 72 132 84" stroke="#3b2825" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- cejas -->
+    <path d="M76 84 Q84 80 92 84" stroke="#2a1b19" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M108 84 Q116 80 124 84" stroke="#2a1b19" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- ojos -->
+    <ellipse cx="84" cy="97" rx="4" ry="5" fill="#2a1b19"/>
+    <ellipse cx="116" cy="97" rx="4" ry="5" fill="#2a1b19"/>
+    <circle cx="85.4" cy="95" r="1.4" fill="#fff"/><circle cx="117.4" cy="95" r="1.4" fill="#fff"/>
+    <!-- mejillas, nariz y sonrisa -->
+    <ellipse cx="76" cy="111" rx="7" ry="4" fill="#f08a8a" opacity=".35"/>
+    <ellipse cx="124" cy="111" rx="7" ry="4" fill="#f08a8a" opacity=".35"/>
+    <path d="M99 104 Q97 109 101 110" stroke="#c98a66" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M89 118 Q100 128 111 118" stroke="#b5575a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- aretes -->
+    <circle cx="64" cy="109" r="3.2" fill="#598392"/><circle cx="136" cy="109" r="3.2" fill="#598392"/>
+  </g>
+</svg>
